@@ -1,0 +1,30 @@
+\section{Projects}
+
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{Production Grade Advanced RAG} $|$ \emph{Python, LangChain, FAISS, sentence-transformers, FastAPI, Gradio} $|$ \href{https://github.com/mrudul-999}{\textbf{Link}}}{Jan 2026}
+\resumeItemListStart
+\resumeItem{\textbf{Engineered an agentic RAG architecture} utilizing an LLM-driven Query Router to classify user intent and dynamically select the optimal tool choice}
+\resumeItem{\textbf{Implemented Query Transformation and Fusion} Retrieval, utilizing an LLM to generate a list of transformed query variations, executing parallel searches against the database.}
+\resumeItem{\textbf{Applied Reranking Post-processing using a} Cross-Encoder model (ms-marco-MiniLM-L-6-v2) to score and compress the fused results, extracting only the highest-signal Retrieved Context.}
+\resumeItem{\textbf{Optimized final LLM generation by} injecting the original query, the routing tool choice, the transformed queries, and the reranked context into a unified prompt, strictly minimizing hallucinations and improving answer depth.}
+\resumeItemListEnd
+
+
+\resumeProjectHeading
+{\textbf{Synapse Multi Agentic AI } $|$ \emph{LangGraph, Python, MCP, Vector DB, Embeddings, FastAPI, HTMX, Gemini API}}{May 2026}
+\resumeItemListStart
+\resumeItem{\textbf{Designed and built a multi-agent research system} using LangGraph to orchestrate a hierarchical planner, tool-execution,
+and debate-based verification pipeline, replacing a single-pass LLM call with an explicit, inspectable state machine supporting
+conditional retries and replanning.}
+\resumeItem{\textbf{Implemented a self-critiquing verification loop} where independent ”steelman” and ”skeptic” agents argue opposing sides of
+each draft claim and a judge agent adjudicates, reducing unsupported claims in generated reports by 40\% compared to a
+single-verifier baseline.}
+\resumeItem{Integrated external tools via the Model Context Protocol (MCP), exposing web search, code execution, and
+vector-database retrieval as swappable MCP servers, enabling dynamic tool selection at runtime rather than hardcoded
+function-calling}
+
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd

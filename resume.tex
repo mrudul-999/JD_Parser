@@ -1,0 +1,194 @@
+%-------------------------
+% One-page resume, built for the F-pattern scan
+% Template base: Jake Gutierrez (https://github.com/sb2nov/resume)
+% Content: Mrudul Nagrale
+%
+% F-pattern logic used here:
+%   1. Top bar     = name + headline + contacts (first horizontal sweep)
+%   2. Second bar  = summary with bold numbers (second, shorter sweep)
+%   3. Left edge   = every bullet starts with a bold action verb
+%                    Numbers are bolded inline, wherever they fall naturally
+%-------------------------
+
+\documentclass[letterpaper,10.5pt]{article}
+
+% ---- Packages (same as the earlier version) ----
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage[english]{babel}
+\usepackage{tabularx}
+\input{glyphtounicode}
+
+% ---- Page style: no header, no footer ----
+\pagestyle{fancy}
+\fancyhf{}
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% ---- Margins: tight, to fit one page ----
+\addtolength{\oddsidemargin}{-0.6in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1.2in}
+\addtolength{\topmargin}{-.65in}
+\addtolength{\textheight}{1.4in}
+
+\urlstyle{same}
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% ---- Section titles: small caps with a rule underneath ----
+\titleformat{\section}{
+  \vspace{-4pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-5pt}]
+
+\pdfgentounicode=1
+
+%-------------------------
+% Helper macros (identical look to the earlier version)
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+% Heading row: bold title left, date right; italic line below
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+% Project heading row: title + stack left, date right
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}[itemsep=1pt, topsep=2pt]}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+\begin{document}
+
+%---------- HEADING (first horizontal bar of the F) ----------
+\begin{center}
+    \textbf{\Huge \scshape Mrudul Nagrale} \\ \vspace{2pt}
+    \small Software Engineer $|$ Backend \& Data Integration $|$ Python $|$ LLMs / RAG \\ \vspace{1pt}
+    \small +49 15757892799 $|$
+    \href{mailto:mrudulnagrale01@gmail.com}{\underline{mrudulnagrale01@gmail.com}} $|$
+    \href{https://www.linkedin.com/in/mrudul-nagrale-032514146/}{\underline{linkedin.com/in/mrudul-nagrale}} $|$
+    \href{https://github.com/mrudul-999}{\underline{github.com/mrudul-999}} \\ \vspace{1pt}
+    \small English C2 $|$ German B1 (moving to B2) $|$ Based in Stuttgart
+\end{center}
+
+%---------- SUMMARY (second, shorter bar of the F) ----------
+\section{Summary}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    Software Engineer with \textbf{3.2 years} in backend development and enterprise data integration.
+    Built \textbf{50+ REST APIs} and ETL pipelines for industrial clients.
+    Now an M.Sc. Computer Science student (AI focus) at the University of Stuttgart.
+    Building \textbf{RAG and multi-agent} LLM systems.
+  }}
+\end{itemize}
+
+%---------- EDUCATION (kept short, 2 lines) ----------
+\section{Education}
+\resumeSubHeadingListStart
+  \resumeSubheading
+    {Universität Stuttgart}{Stuttgart, Germany}
+    {M.Sc. Computer Science, AI focus}{Oct 2025 -- Present}
+  \resumeSubheading
+    {Pune Institute of Computer Technology}{Pune, India}
+    {B.E. Information Technology \textbf{(Grade: 1.5)}}{Aug 2018 -- Jun 2022}
+\resumeSubHeadingListEnd
+
+%---------- SKILLS (bold label on the left = vertical stem of the F) ----------
+\section{Technical Skills}
+\begin{itemize}[leftmargin=0.15in, label={}]
+  \small{\item{
+    \textbf{Languages:} Python, Java, SQL, Node.js, C++ \\
+    \textbf{AI / ML:} RAG, LangChain, LangGraph, MCP, GenAI, scikit-learn, XGBoost, PyTorch \\
+    \textbf{Backend \& Data:} REST API design, ETL, Caching, Distributed Systems, PostgreSQL, FastAPI, Spring, Docker \\
+    \textbf{Tools:} Git, Linux, CI/CD, Jira, Kubernetes (basic), Grafana (basic)
+  }}
+\end{itemize}
+
+%---------- WORK EXPERIENCE ----------
+% Rule: each bullet starts with a bold action verb.
+% Numbers are bolded wherever they fall in the sentence.
+\section{Professional Experience}
+\resumeSubHeadingListStart
+
+  \resumeSubheading
+    {Software Engineer II \textbar{} eQ Technologic}{Sept 2023 -- Sept 2025}
+    {Java, Python, SQL, PostgreSQL, Caching, Distributed Systems}{Pune, India}
+  \resumeItemListStart
+    \resumeItem{\textbf{Resolved} a database connection pool exhaustion bug caused by unclosed resources. Cut related tickets by \textbf{75\%} (\textbf{20 tickets to 5} in the next sprint).}
+    \resumeItem{\textbf{Engineered} parallel connection initialization. Cut deployment warm-up time by \textbf{60\%} (\textbf{30 min to 12 min}).}
+    \resumeItem{\textbf{Boosted} transaction throughput by \textbf{26\%} after adding a caching layer at the data access level.}
+    \resumeItem{\textbf{Architected} a distributed in-memory cluster to centralize connection management across servers. Reduced resource exhaustion issues by \textbf{74\%}.}
+    \resumeItem{\textbf{Migrated 87 REST endpoints} from role-based to feature-level permissions. Built a two-layer authorization model to remove overprivileged access.}
+  \resumeItemListEnd
+
+  \resumeSubheading
+    {Software Engineer I \textbar{} eQ Technologic}{Aug 2022 -- Sept 2023}
+    {Python, Java, SQL, ETL, REST APIs, Enterprise Integration}{Pune, India}
+  \resumeItemListStart
+    \resumeItem{\textbf{Delivered 50+ REST APIs} on an enterprise integration platform. Defined contracts, transformations, orchestration, and security for industrial clients.}
+    \resumeItem{\textbf{Refactored} a legacy PLM-to-PLM bill of materials integration for a major industrial client. Cut processing for a \textbf{500-part} BOM from \textbf{10 min to 5 min}.}
+    \resumeItem{\textbf{Built} an automated API test framework. Cut manual verification from \textbf{3 hours to 15 minutes}.}
+    \resumeItem{\textbf{Integrated} ERP data (parts, documents, workflow) into a manufacturing system using XML transformation.}
+  \resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%---------- PROJECTS (top 3 only) ----------
+\section{Projects}
+\resumeSubHeadingListStart
+
+\resumeProjectHeading
+{\textbf{Synapse: Multi-Agent Research System} $|$ \emph{LangGraph, MCP, FastAPI, VectorDB, Gemini API} $|$ \href{https://github.com/mrudul-999/Synapse}{\textbf{GitHub}}}{May 2026}
+\resumeItemListStart
+\resumeItem{\textbf{Built} a multi-agent research system. A hierarchical planner, tool execution, and debate-based verification run as an inspectable state machine with retries and replanning.}
+\resumeItem{\textbf{Implemented} a self-critiquing loop. Steelman and skeptic agents argue each claim and a judge decides. Unsupported claims dropped by \textbf{40\%} against a single-verifier baseline.}
+\resumeItem{\textbf{Integrated} web search, code execution, and vector retrieval as swappable tool servers. Tools are chosen at runtime.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Production-Grade Advanced RAG} $|$ \emph{Python, LangChain, FAISS, FastAPI, Gradio} $|$ \href{https://github.com/mrudul-999/rag-document-qa}{\textbf{GitHub}}}{Jan 2026}
+\resumeItemListStart
+\resumeItem{\textbf{Engineered} an agentic RAG system. An LLM query router picks the right tool for each question.}
+\resumeItem{\textbf{Implemented} query transformation and fusion retrieval. Parallel searches run over LLM-generated query variants.}
+\resumeItem{\textbf{Applied} cross-encoder reranking. Only the highest-signal context reaches the prompt, which cuts hallucinations.}
+\resumeItemListEnd
+
+\resumeProjectHeading
+{\textbf{Predictive Maintenance ML Pipeline} $|$ \emph{Python, XGBoost, PyTorch, MLflow, FastAPI} $|$ \href{https://github.com/mrudul-999/PredictiveMLPipeline}{\textbf{GitHub}}}{Feb 2026 -- Ongoing}
+\resumeItemListStart
+\resumeItem{\textbf{Engineered 15+ rolling-window features} and a piecewise linear target (capped at \textbf{125 cycles}) to estimate turbofan Remaining Useful Life on NASA CMAPSS.}
+\resumeItem{\textbf{Trained} Random Forest, XGBoost, and LSTM models. Tracked all experiments. Best validation RMSE of \textbf{18.4 cycles}, a \textbf{41\%} improvement over baseline.}
+\resumeItem{\textbf{Built} a real-time REST inference endpoint with schema validation of incoming sensor data.}
+\resumeItemListEnd
+
+\resumeSubHeadingListEnd
+
+%-------------------------------------------
+\end{document}

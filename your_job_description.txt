@@ -1,0 +1,23 @@
+Tasks
+You will be part of our team full-time for at least 6 months.
+
+Your responsibilities:
+
+Contributing to the design of our software architecture for HybridGrid applications in the field of renewable energies, including projects in e-mobility, hydrogen and storage systems;
+Integration of BI and time series analysis for modeling complex energy supply systems;
+Frontend / Backend development;
+Process design for and with customers & network operators;
+Supporting the project development team in their daily business, especially with organizational and administrative tasks.
+Development of AI models for the analysis and forecasting of time series
+qualification
+Interest and enthusiasm for jointly transforming the energy system. Enrollment in a degree program in computer science, engineering, or a natural science (advanced Bachelor's/Master's level);
+Ideally, you already have experience in developing web applications.
+Prior knowledge in the field of energy is advantageous, especially a strong interest in the field of renewable energies;
+Teamwork skills and a passion for working in a rapidly growing, dynamic environment;
+A hands-on mentality and the desire to actively shape the future of a growing company.
+Benefits
+We offer you: the opportunity to contribute to the dynamic future industry of renewable energy;
+a friendly working environment,
+as well as flat communication and decision-making hierarchies;
+A high degree of creative freedom and development opportunities.
+Compensation: €1,500.00 per month
