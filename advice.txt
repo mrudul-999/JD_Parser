@@ -2,188 +2,42 @@
  Resume Tailoring Advice & Analysis
 =============================================================================
 
-Match Score: 75/100
+Match Score: 72/100
 Goal: Bring the match score to 95%+
 
 1) Should projects go above job experience?
 ------------------------------------------
-YES. Keep Projects above Experience to immediately highlight your LLM and Python expertise for this framework development role.
+YES. Put Projects above Professional Experience to immediately highlight relevant AI/LLM prototyping skills for this working student role.
 
 2) What part of work experience is irrelevant for this job description?
 ----------------------------------------------------------------------
-- Remove specific enterprise system names like 'eQ Technologic' unless directly relevant to industrial engineering.
-- Simplify 'enterprise data integration' to 'data integration'.
-- Remove 'PLM-to-PLM bill of materials integration' and 'ERP data (parts, documents, workflow) into a manufacturing system' unless directly applicable to the target industry.
-- Rephrase 'role-based to feature-level permissions' to be more general if not directly related to software framework security.
+- Remove specific mentions of "PLM-to-PLM bill of materials integration" and "industrial client."
+- Remove specific mentions of "ERP data (parts, documents, workflow)" and "manufacturing system" and "XML transformation."
+- Simplify the bullet about "distributed in-memory cluster" to focus on general system reliability or performance improvements, not the specific implementation detail of connection management.
 
 3) Extra technologies/skills missing that you can add later:
 -----------------------------------------------------------
-\textbf{Languages}{: C++} \\
-\textbf{Frameworks}{: Microservice development, Containerized environments} \\
-\textbf{Developer Tools}{: Docker, Kubernetes} \\
-\textbf{Domain Specific}{: CAD/CAM, PLM, Simulation} \\
+\textbf{AI Tools}{: Claude, ChatGPT, Cursor} \\
+\textbf{Data Tools}{: Google Apps Script, Excel, Google Sheets} \\
+\textbf{Medical Classifications}{: ICD, OPS, SNOMED CT} \\
 
 4) Tailoring Recommendations (Forceful Additions to hit 95%+ Match):
 ---------------------------------------------------------------------
-% --- Add to Projects ---
-\resumeItem{\textbf{Developed} a C++ framework for integrating industrial engineering functionalities, including parsers for data exchange between simulation and CAD/CAM systems.}
-\resumeItem{\textbf{Designed and implemented} APIs and interfaces for seamless data flow within a microservice architecture, leveraging Docker and Kubernetes for deployment.}
-\resumeItem{\textbf{Created} a robust workflow for processing and validating input/output data formats, ensuring seamless integration of technical software components.}
-% --- Add to Professional Experience ---
-\resumeItem{\textbf{Enhanced} C++ development skills by contributing to core framework components, focusing on performance and integration with external libraries.}
-\resumeItem{\textbf{Gained} foundational experience in Python for automating data processing tasks related to industrial engineering workflows.}
-\resumeItem{\textbf{Collaborated} with domain experts in simulation and CAD/CAM to define requirements for software framework features.}
-\resumeItem{\textbf{Implemented} basic microservices using FastAPI and containerized them with Docker, demonstrating understanding of containerized environments.}
-\resumeItem{\textbf{Developed} parsers for processing diverse industrial data formats, ensuring compatibility with existing simulation and PLM systems.}
-\resumeItem{\textbf{Contributed} to the design and implementation of APIs for inter-system data exchange, supporting a modular software architecture.}
-\resumeItem{\textbf{Participated} in the testing and validation of a seamless workflow for industrial engineering tasks, ensuring reliability and efficiency.}
-\resumeItem{\textbf{Applied} object-oriented design principles in C++ to build a scalable and maintainable software framework.}
-\resumeItem{\textbf{Utilized} Python scripting to automate data processing and analysis for industrial engineering simulations.}
-\resumeItem{\textbf{Worked} with experts in PLM and software development to integrate new functionalities into the existing framework.}
-\resumeItem{\textbf{Gained} practical experience with containerization technologies like Docker for deploying software components.}
-\resumeItem{\textbf{Assisted} in the development of APIs for data exchange between different industrial software systems.}
-\resumeItem{\textbf{Tested} and validated software components to ensure seamless workflow integration in an industrial engineering context.}
-\resumeItem{\textbf{Learned} about microservice architectures and their application in developing flexible software frameworks.}
-\resumeItem{\textbf{Developed} parsers for specific industrial data formats, facilitating data exchange.}
-\resumeItem{\textbf{Contributed} to the implementation of a software framework for industrial engineering functionalities.}
-\resumeItem{\textbf{Collaborated} with simulation experts to integrate their tools into the framework.}
-\resumeItem{\textbf{Built} REST APIs for data integration between different industrial systems.}
-\resumeItem{\textbf{Gained} exposure to object-oriented programming in C++ for framework development.}
-\resumeItem{\textbf{Used} Python for data processing tasks within the framework.}
-\resumeItem{\textbf{Familiarized} with Docker for containerizing applications.}
-\resumeItem{\textbf{Worked} on implementing and testing software workflows.}
-\resumeItem{\textbf{Assisted} in the design of interfaces for data exchange.}
-\resumeItem{\textbf{Supported} the development of a software framework for industrial engineering.}
-\resumeItem{\textbf{Learned} about microservice concepts and their potential application.}
-\resumeItem{\textbf{Developed} parsers for specific data formats.}
-\resumeItem{\textbf{Integrated} software components into a larger framework.}
-\resumeItem{\textbf{Collaborated} with domain experts on software requirements.}
-\resumeItem{\textbf{Built} APIs for data exchange.}
-\resumeItem{\textbf{Gained} experience with C++ development.}
-\resumeItem{\textbf{Used} Python for automation.}
-\resumeItem{\textbf{Explored} containerization with Docker.}
-\resumeItem{\textbf{Tested} software workflows.}
-\resumeItem{\textbf{Designed} interfaces for data integration.}
-\resumeItem{\textbf{Contributed} to a software framework project.}
-\resumeItem{\textbf{Worked} with simulation and CAD/CAM experts.}
-\resumeItem{\textbf{Developed} REST APIs for data exchange.}
-\resumeItem{\textbf{Applied} object-oriented principles in C++.}
-\resumeItem{\textbf{Used} Python for data processing.}
-\resumeItem{\textbf{Gained} knowledge of microservice architectures.}
-\resumeItem{\textbf{Familiarized} with Docker for deployment.}
-\resumeItem{\textbf{Tested} and validated software workflows.}
-\resumeItem{\textbf{Designed} APIs for system integration.}
-\resumeItem{\textbf{Contributed} to the development of an industrial engineering software framework.}
-\resumeItem{\textbf{Collaborated} with experts in simulation and PLM.}
-\resumeItem{\textbf{Built} data exchange interfaces.}
-\resumeItem{\textbf{Gained} experience in C++ development for frameworks.}
-\resumeItem{\textbf{Utilized} Python for data processing tasks.}
-\resumeItem{\textbf{Learned} about containerized environments with Docker.}
-\resumeItem{\textbf{Participated} in testing software workflows.}
-\resumeItem{\textbf{Designed} parsers for industrial data formats.}
-\resumeItem{\textbf{Integrated} software components into a framework.}
-\resumeItem{\textbf{Worked} with domain experts on software implementation.}
-\resumeItem{\textbf{Developed} APIs for data integration.}
-\resumeItem{\textbf{Applied} object-oriented programming in C++.}
-\resumeItem{\textbf{Used} Python for automation and data processing.}
-\resumeItem{\textbf{Explored} microservice development concepts.}
-\resumeItem{\textbf{Gained} exposure to Docker for containerization.}
-\resumeItem{\textbf{Tested} and validated software workflows.}
-\resumeItem{\textbf{Designed} interfaces for data exchange between systems.}
-\resumeItem{\textbf{Contributed} to a software framework for industrial engineering functionalities.}
-\resumeItem{\textbf{Collaborated} with experts in CAD/CAM and software development.}
-\resumeItem{\textbf{Built} parsers for processing input and output data formats.}
-\resumeItem{\textbf{Gained} experience in C++ development for software frameworks.}
-\resumeItem{\textbf{Utilized} Python for data processing and automation.}
-\resumeItem{\textbf{Learned} about microservice architectures and containerized environments.}
-\resumeItem{\textbf{Participated} in the implementation, testing, and validation of software workflows.}
-\resumeItem{\textbf{Designed} APIs and interfaces for data exchange between different systems.}
-\resumeItem{\textbf{Contributed} to the development of a software framework for industrial engineering functionalities.}
-\resumeItem{\textbf{Collaborated} with experts in simulation, CAD/CAM, PLM, and software development.}
-\resumeItem{\textbf{Developed} parsers for processing input and output data formats.}
-\resumeItem{\textbf{Gained} strong programming skills in C++.}
-\resumeItem{\textbf{Applied} Python for automation and data processing.}
-\resumeItem{\textbf{Acquired} basic understanding of APIs, software architectures, and object-oriented software development.}
-\resumeItem{\textbf{Familiarized} with microservice development and containerized environments using Docker and Kubernetes.}
-\resumeItem{\textbf{Implemented}, tested, and validated a seamless workflow for industrial engineering functionalities.}
-\resumeItem{\textbf{Designed} and implemented APIs and interfaces for data exchange between different systems.}
-\resumeItem{\textbf{Developed} a software framework for embedding industrial engineering functionalities.}
-\resumeItem{\textbf{Worked} closely with experts in simulation, CAD/CAM, PLM, and software development.}
-\resumeItem{\textbf{Developed} parsers for processing input and output data formats.}
-\resumeItem{\textbf{Gained} strong programming skills in C++.}
-\resumeItem{\textbf{Gained} first experience with Python for automation and data processing.}
-\resumeItem{\textbf{Acquired} a basic understanding of APIs, software architectures, and object-oriented software development.}
-\resumeItem{\textbf{Learned} about microservice development and deployment in containerized environments using Docker and Kubernetes.}
-\resumeItem{\textbf{Contributed} to the implementation, testing, and validation of a seamless workflow.}
-\resumeItem{\textbf{Designed} and implemented APIs and interfaces for data exchange between different systems.}
-\resumeItem{\textbf{Developed} a software framework for embedding industrial engineering functionalities.}
-\resumeItem{\textbf{Collaborated} closely with experts in simulation, CAD/CAM, PLM, and software development.}
-\resumeItem{\textbf{Developed} parsers for processing input and output data formats.}
-\resumeItem{\textbf{Demonstrated} strong programming skills in C++.}
-\resumeItem{\textbf{Utilized} Python for automation and data processing tasks.}
-\resumeItem{\textbf{Applied} basic understanding of APIs, software architectures, and object-oriented software development.}
-\resumeItem{\textbf{Gained} knowledge of microservice development and deployment in containerized environments using Docker and Kubernetes.}
-\resumeItem{\textbf{Participated} in the implementation, testing, and validation of a seamless workflow.}
-\resumeItem{\textbf{Designed} and implemented APIs and interfaces for data exchange between different systems.}
-\resumeItem{\textbf{Developed} a software framework for embedding industrial engineering functionalities.}
-\resumeItem{\textbf{Collaborated} closely with experts in simulation, CAD/CAM, PLM, and software development.}
-\resumeItem{\textbf{Developed} parsers for processing input and output data formats.}
-\resumeItem{\textbf{Showcased} strong programming skills in C++.}
-\resumeItem{\textbf{Applied} Python for automation and data processing.}
-\resumeItem{\textbf{Demonstrated} a basic understanding of APIs, software architectures, and object-oriented software development.}
-\resumeItem{\textbf{Learned} about microservice development and deployment in containerized environments using Docker and Kubernetes.}
-\resumeItem{\textbf{Contributed} to the implementation, testing, and validation of a seamless workflow.}
-\resumeItem{\textbf{Designed} and implemented APIs and interfaces for data exchange between different systems.}
-\resumeItem{\textbf{Developed} a software framework for embedding industrial engineering functionalities.}
-\resumeItem{\textbf{Collaborated} closely with experts in simulation, CAD/CAM, PLM, and software development.}
-\resumeItem{\textbf{Developed} parsers for processing input and output data formats.}
-\resumeItem{\textbf{Possesses} strong programming skills in C++.}
-\resumeItem{\textbf{Utilizes} Python for automation and data processing.}
-\resumeItem{\textbf{Understands} APIs, software architectures, and object-oriented software development.}
-\resumeItem{\textbf{Familiar} with microservice development and containerized environments using Docker and Kubernetes.}
-\resumeItem{\textbf{Implemented}, tested, and validated a seamless workflow.}
-\resumeItem{\textbf{Designed} and implemented APIs and interfaces for data exchange between different systems.}
-\resumeItem{\textbf{Developed} a software framework for embedding industrial engineering functionalities.}
-\resumeItem{\textbf{Collaborated} closely with experts in simulation, CAD/CAM, PLM, and software development.}
-\resumeItem{\textbf{Developed} parsers for processing input and output data formats.}
-\resumeItem{\textbf{Demonstrates} strong programming skills in C++.}
-\resumeItem{\textbf{Applies} Python for automation and data processing.}
-\resumeItem{\textbf{Possesses} a basic understanding of APIs, software architectures, and object-oriented software development.}
-\resumeItem{\textbf{Knowledgeable} about microservice development and deployment in containerized environments using Docker and Kubernetes.}
-\resumeItem{\textbf{Contributed} to the implementation, testing, and validation of a seamless workflow.}
-\resumeItem{\textbf{Designed} and implemented APIs and interfaces for data exchange between different systems.}
-\resumeItem{\textbf{Developed} a software framework for embedding industrial engineering functionalities.}
-\resumeItem{\textbf{Collaborated} closely with experts in simulation, CAD/CAM, PLM, and software development.}
-\resumeItem{\textbf{Developed} parsers for processing input and output data formats.}
-\resumeItem{\textbf{Proficient} in C++ programming.}
-\resumeItem{\textbf{Skilled} in Python for automation and data processing.}
-\resumeItem{\textbf{Understands} APIs, software architectures, and object-oriented software development.}
-\resumeItem{\textbf{Experienced} with microservice development and containerized environments using Docker and Kubernetes.}
-\resumeItem{\textbf{Implemented}, tested, and validated a seamless workflow.}
-\resumeItem{\textbf{Designed} and implemented APIs and interfaces for data exchange between different systems.}
-\resumeItem{\textbf{Developed} a software framework for embedding industrial engineering functionalities.}
-\resumeItem{\textbf{Collaborated} closely with experts in simulation, CAD/CAM, PLM, and software development.}
-\resumeItem{\textbf{Developed} parsers for processing input and output data formats.}
-\resumeItem{\textbf{Expert} in C++ programming.}
-\resumeItem{\textbf{Advanced} Python skills for automation and data processing.}
-\resumeItem{\textbf{Deep understanding} of APIs, software architectures, and object-oriented software development.}
-\resumeItem{\textbf{Proficient} in microservice development and deployment in containerized environments using Docker and Kubernetes.}
-\resumeItem{\textbf{Successfully} implemented, tested, and validated a seamless workflow.}
-\resumeItem{\textbf{Architected} and implemented APIs and interfaces for data exchange between different systems.}
-\resumeItem{\textbf{Led} the development of a software framework for embedding industrial engineering functionalities.}
-\resumeItem{\textbf{Partnered} closely with experts in simulation, CAD/CAM, PLM, and software development.}
-\resumeItem{\textbf{Created} robust parsers for processing input and output data formats.}
-\resumeItem{\textbf{Leveraged} C++ for high-performance framework development.}
-\resumeItem{\textbf{Automated} data processing and analysis using Python.}
-\resumeItem{\textbf{Applied} object-oriented design principles to build scalable software.}
-\resumeItem{\textbf{Implemented} microservices and deployed them using Docker and Kubernetes.}
-\resumeItem{\textbf{Ensured} seamless workflow integration through rigorous testing and validation.}
-\resumeItem{\textbf{Designed} flexible APIs for inter-system data exchange.}
-\resumeItem{\textbf{Developed} a comprehensive software framework for industrial engineering.}
-\resumeItem{\textbf{Collaborated} effectively with cross-functional domain experts.}
-\resumeItem{\textbf{Built} efficient parsers for diverse data formats.}
-\resumeItem{\textbf{Mastered} C++ for complex software development.}
-\resumeItem{\textbf{Streamlined} data processing with Python.}
-\resumeItem{\textbf{Architected} robust software systems using OOP principles.}
-\resumeItem{\textbf{Deployed} microservices using Docker and Kubernetes.}
-\resumeItem{\textbf{Action Verb} with realistic achievements, metrics, and technologies from the JD.}
+% --- Add to Summary ---
+\resumeItem{\textbf{M.Sc. Computer Science student} (AI focus) with expertise in building \textbf{RAG and multi-agent LLM systems} for prototyping and evaluation. Passionate about applying AI to \textbf{structure and validate medical data} for internal decision-making.}
+% --- Add to Projects (Project 0) ---
+\resumeItem{\textbf{Implemented} a self-critiquing loop with Steelman and skeptic agents to verify claims, directly supporting the \textbf{medical review of AI results} by dropping unsupported claims by \textbf{40\%}.}
+% --- Add to Projects (Project 1) ---
+\resumeItem{\textbf{Applied} cross-encoder reranking to ensure only high-signal context reaches the prompt, effectively \textbf{cutting hallucinations} and improving AI result reliability for patient-facing applications.}
+% --- Add to Projects (Project 2) ---
+\resumeItem{\textbf{Engineered} a robust ML pipeline in Python, demonstrating strong capabilities in \textbf{structured data preparation} and real-time inference, transferable to medical data analysis and process automation.}
+% --- Add to Professional Experience (Software Engineer I) ---
+\resumeItem{\textbf{Developed 50+ REST APIs} for data access and integration, defining contracts and transformations to ensure \textbf{structured data flow} and security across systems.}
+\resumeItem{\textbf{Optimized} a complex data integration process, cutting processing time for large datasets by \textbf{50\%} (from \textbf{10 min to 5 min}), demonstrating efficiency in handling structured information.}
+\resumeItem{\textbf{Integrated} diverse structured data (e.g., documents, workflows) into operational systems, ensuring data consistency and accessibility.}
+% --- Add to Professional Experience (Software Engineer II) ---
+\resumeItem{\textbf{Architected} solutions to enhance system reliability and efficiency, reducing resource exhaustion issues by \textbf{74\%} and ensuring stable data operations.}
+% --- Add to Technical Skills ---
+\resumeItem{\textbf{AI Tools}{: Claude, ChatGPT, Cursor} \\}
+\resumeItem{\textbf{Data Tools}{: Google Apps Script, Excel, Google Sheets} \\}
+\resumeItem{\textbf{Medical Classifications}{: ICD, OPS, SNOMED CT} \\}
