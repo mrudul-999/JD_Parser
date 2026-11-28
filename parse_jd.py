@@ -10,26 +10,28 @@ import time
 
 # Constants
 API_KEY_ENV = "GEMINI_API_KEY"
-DEFAULT_API_KEY = "AIzaSyCNEGRDXxjUh1AtzvuCVw7jtVQUIOj6710"
 
 def get_api_key():
     """Retrieves the Gemini API key from environment variables or a local .env file."""
     # Check environment variable
     key = os.environ.get(API_KEY_ENV)
-    if key:
-        return key
+    if key and key.strip():
+        return key.strip()
         
     # Check workspace .env file
     if os.path.exists(".env"):
         try:
             with open(".env", "r", encoding="utf-8") as f:
                 for line in f:
-                    if line.strip().startswith("GEMINI_API_KEY="):
-                        return line.split("=", 1)[1].strip()
+                    line = line.strip()
+                    if line.startswith("GEMINI_API_KEY="):
+                        val = line.split("=", 1)[1].strip().strip('"').strip("'")
+                        if val:
+                            return val
         except Exception:
             pass
             
-    return DEFAULT_API_KEY
+    return None
 
 def parse_resume_projects(content):
     """Parses the text content of resume.tex to extract project blocks."""
